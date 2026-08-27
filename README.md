@@ -1,6 +1,6 @@
 # dani skills
 
-Skills for coding agents, written by Danil Makarov. Installing this
+Skills for coding agents, written. Installing this
 repository gives an agent every skill in it under the `dani:` prefix —
 `dani:doc-style`, `dani:swe`, and so on.
 
