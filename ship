@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+# One command: ship this repository's skills to Claude Code, Codex, and Pi.
+exec node "$(dirname "$0")/scripts/ship.mjs" "$@"

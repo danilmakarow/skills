@@ -1,0 +1,31 @@
+{
+  "name": "dani-skills",
+  "owner": {
+    "name": "Danil Makarov",
+    "url": "https://github.com/danilmakarow"
+  },
+  "metadata": {
+    "description": "Danil Makarov's public skills for coding agents. Install the dani plugin from here to get every skill under the dani: prefix.",
+    "version": "0.2.1"
+  },
+  "plugins": [
+    {
+      "name": "dani",
+      "source": "./",
+      "description": "Danil Makarov's shareable skills for coding agents: documentation, design, and engineering-craft workflows.",
+      "version": "0.2.1",
+      "author": {
+        "name": "Danil Makarov",
+        "url": "https://github.com/danilmakarow"
+      },
+      "keywords": [
+        "skills",
+        "documentation",
+        "architecture",
+        "code-style",
+        "workflows"
+      ],
+      "category": "workflow"
+    }
+  ]
+}

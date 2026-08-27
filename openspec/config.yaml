@@ -1,0 +1,56 @@
+schema: spec-driven
+
+context: |
+  This repository is a Claude Code plugin named "dani" and its own
+  marketplace named "dani-skills". It holds skills for coding agents: one
+  directory per skill under skills/, each with a SKILL.md and any reference
+  files. The plugin name becomes the prefix every skill loads under, so a
+  skill in skills/doc-style/ loads as dani:doc-style.
+
+  Two sibling repositories hold the other tiers, with the same layout and the
+  same ship script: skills-private (private GitHub repository, prefix
+  dani-private) and skills-local (no remote, prefix dani-local).
+
+  Three harnesses consume these skills. Claude Code and Codex install the
+  plugin from the marketplace, which COPIES the files, so the version in
+  .claude-plugin/plugin.json and .claude-plugin/marketplace.json must be
+  bumped for an edit to reach them. Pi reads the skills/ directory live from
+  a path listed in ~/.pi/agent/settings.json. ./ship handles all three.
+
+  No runtime dependencies. scripts/ship.mjs is plain Node ESM using only
+  built-in modules, and is byte-identical across the three repositories.
+  JavaScript follows Metarhia style: single quotes, semicolons, 80 columns.
+
+  Prose follows Google's documentation rules: active voice, one idea per
+  sentence, scope and audience declared in the opening.
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+# Example:
+#   context: |
+#     Tech stack: TypeScript, React, Node.js
+#     We use conventional commits
+#     Domain: e-commerce platform
+
+# Per-artifact rules (optional)
+# Add custom rules for specific artifacts.
+# Example:
+#   rules:
+#     proposal:
+#       - Keep proposals under 500 words
+#       - Always include a "Non-goals" section
+#     tasks:
+#       - Break tasks into chunks of max 2 hours
+
+# Per-operation guidance (optional)
+# Add advisory guidance for how apply and archive work should be conducted.
+# This is separate from artifact rules above.
+# Example:
+#   operations:
+#     apply:
+#       guidance:
+#         - Keep test summaries concise
+#     archive:
+#       guidance:
+#         - Summarize the archive outcome before finishing
