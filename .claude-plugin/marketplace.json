@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Danil Makarov's public skills for coding agents. Install the dani plugin from here to get every skill under the dani: prefix.",
-    "version": "0.2.1"
+    "version": "0.2.4"
   },
   "plugins": [
     {
       "name": "dani",
       "source": "./",
       "description": "Danil Makarov's shareable skills for coding agents: documentation, design, and engineering-craft workflows.",
-      "version": "0.2.1",
+      "version": "0.2.4",
       "author": {
         "name": "Danil Makarov",
         "url": "https://github.com/danilmakarow"
